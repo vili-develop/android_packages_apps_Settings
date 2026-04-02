@@ -283,5 +283,12 @@
             android:key="vr_display_pref"
             android:title="@string/display_vr_pref_title"
             android:fragment="com.android.settings.display.VrDisplayPreferencePicker"/>
+
+        <com.android.settingslib.PrimarySwitchPreference
+            android:key="gpu_driver_toggle"
+            android:title="@string/gpu_driver_toggle_title"
+            android:summary="@string/gpu_driver_toggle_summary"
+            android:fragment="com.android.settings.display.GpuDriverSettingsFragment"
+            settings:controller="com.android.settings.display.GpuDriverTogglePreferenceController" />
     </PreferenceCategory>
 </PreferenceScreen>

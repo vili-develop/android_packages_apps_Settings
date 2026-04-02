@@ -447,4 +447,9 @@
     <!-- Media art -->
     <string name="media_art_title">Media cover art</string>
     <string name="media_art_summary">Display media cover art when available</string>
+
+    <!-- GPU driver toggle -->
+    <string name="gpu_driver_toggle_title">Enhanced GPU driver</string>
+    <string name="gpu_driver_toggle_summary">Use Adreno V driver for selected apps. Requires app restart to take effect.</string>
+    <string name="gpu_driver_opt_in_apps_title">Enabled apps</string>
 </resources>
